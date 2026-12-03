@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Filament\Books\FarmExtraPartyResource\Pages;
+
+use App\Filament\Books\FarmExtraPartyResource;
+use Filament\Resources\Pages\EditRecord as BasePage;
+
+class EditRecord extends BasePage
+{
+    protected static string $resource = FarmExtraPartyResource::class;
+}
